@@ -1,4 +1,7 @@
 # Project Parallax
+
+[GitHub profile](https://github.com/MJNolan37) / [Portfolio](https://github.com/MJNolan37/Portfolio) / Project Parallax
+
 **Equity Dispersion, Attribution, and Return Structure**
 
 > **Status: Phase 1 Complete | Phase 2.1 Specification and Implementation Disclosed (Synthetic Validation Only) | No Hypothesis Testing Has Occurred**
